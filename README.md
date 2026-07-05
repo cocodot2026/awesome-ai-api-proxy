@@ -120,7 +120,6 @@ market, not a workaround niche.
 | 🟢 [LiteLLM](https://litellm.ai) | gateway-oss | — | Open-source gateway + enterprise tier. Self-hosted; not retail. |
 | 🟢 [Helicone](https://helicone.ai) | observability | — | LLM observability gateway; logging/analytics focus. |
 | 🟢 [AIMLAPI](https://aimlapi.com) | aggregator | Card/Crypto | Prepaid from $20; crypto support implies payment-friction workaround. |
-| 🟢 [RouteScope](https://www.routescope.ai/?utm_source=GitHub&campaignid=c23f775c214147aca67e2c8030d0a08f&utm_term=github) | aggregator | Card/Crypto | Unified AI model aggregation & distribution gateway. Cross-format conversion of 100+ LLMs into OpenAI/Claude/Gemini-compatible interfaces. Single API key, centralized dashboard, no monthly commitment — pay-as-you-go credits apply to all models. Plans start at $5. |
 | 🟡 [UnoRouter](https://unorouter.ai) | aggregator | Card | Built on the new-api gateway. One key across multiple upstreams with latency-based routing and failover; OpenAI/Anthropic/Gemini formats auto-detected. Pay-as-you-go credits plus a free model tier. Also targets roleplay clients (SillyTavern, Janitor.AI, RisuAI, Chub). Public pricing JSON at /api/pricing. |
 <!-- providers:global_gateways:end -->
 
@@ -234,7 +233,7 @@ from operators — one factual sentence in `notes`, no superlatives.
 > Machine-readable source: [`data/prices.latest.json`](data/prices.latest.json).
 
 <!-- prices:start -->
-_Snapshot date: **2026-06-07**. 3026 price records across 5 providers. **Reference column** is OpenRouter (officially-authorized, ~5% markup). Rows sorted cheapest-by-OpenRouter first. ⚠ = relay quotes <50% of OpenRouter — verify with [canary prompts](docs/canary-prompts.md) before trusting._
+_Snapshot date: **2026-07-05**. 3059 price records across 4 providers. **Reference column** is OpenRouter (officially-authorized, ~5% markup). Rows sorted cheapest-by-OpenRouter first. ⚠ = relay quotes <50% of OpenRouter — verify with [canary prompts](docs/canary-prompts.md) before trusting._
 
 #### Six indicator models, six providers, one snapshot
 
@@ -254,34 +253,32 @@ _Output-token equivalents and the full-matrix heatmap: [`assets/charts/`](assets
 
 ### Tier 1 — cheapest viable (routine, batch summaries) — USD per 1M input tokens
 
-| Model | OpenRouter (ref) | Atlas Cloud | Relaydance | UiUiAPI | bltcy |
-|---|---|---|---|---|---|
-| `deepseek-v3` | $0.200 | $0.216 | — | $2.000 | $2.000 |
-| `deepseek-r1` | $0.700 | $0.550 | — | $4.000 | $4.000 |
+| Model | OpenRouter (ref) | Atlas Cloud | UiUiAPI | bltcy |
+|---|---|---|---|---|
+| `deepseek-v3` | $0.200 | $0.216 | $2.000 | $2.000 |
+| `deepseek-r1` | $0.700 | $0.550 | $4.000 | $4.000 |
 
 ### Tier 2 — daily driver (agent, coding) — USD per 1M input tokens
 
-| Model | OpenRouter (ref) | Atlas Cloud | Relaydance | UiUiAPI | bltcy |
-|---|---|---|---|---|---|
-| `gemini-3-flash` | $1.500 | $1.500 | — | — | — |
-| `gpt-5.4` | $2.500 | $2.500 | — | $2.500 | $2.500 |
-| `claude-sonnet-4.6` | $3.000 | $3.000 | — | $3.000 | $3.000 |
+| Model | OpenRouter (ref) | Atlas Cloud | UiUiAPI | bltcy |
+|---|---|---|---|---|
+| `gemini-3-flash` | $1.500 | $1.500 | $1.500 | $1.500 |
+| `gpt-5.4` | $2.500 | $2.500 | $2.500 | $2.500 |
+| `claude-sonnet-4.6` | $3.000 | $3.000 | $3.000 | $3.000 |
 
 ### Tier 3 — top frontier (hardest problems) — USD per 1M input tokens
 
-| Model | OpenRouter (ref) | Atlas Cloud | Relaydance | UiUiAPI | bltcy |
-|---|---|---|---|---|---|
-| `grok-4.3` | $1.250 | $1.250 | $1.125 | — | — |
-| `claude-opus-4.8` | $5.000 | $5.000 | — | — | — |
-| `gpt-5.5-pro` | $30.00 | — | — | — | — |
+| Model | OpenRouter (ref) | Atlas Cloud | UiUiAPI | bltcy |
+|---|---|---|---|---|
+| `grok-4.3` | $1.250 | $1.250 | — | — |
+| `claude-opus-4.8` | $5.000 | $5.000 | — | — |
+| `gpt-5.5-pro` | $30.00 | — | — | — |
 
 ### Tier 4 — multimodal (different units, can't compare to text)
 
-| Model | Unit | OpenRouter (ref) | Atlas Cloud | Relaydance | UiUiAPI | bltcy |
-|---|---|---|---|---|---|---|
-| `grok-imagine-video-1.5` | USD per 1M input tokens | — | — | $2.083 | — | — |
-| `grok-imagine-video-1.5` | USD per 1M output tokens | — | — | $2.083 | — | — |
-| `grok-imagine-video-1.5` | USD per second | — | — | — | — | — |
+| Model | Unit | OpenRouter (ref) | Atlas Cloud | UiUiAPI | bltcy |
+|---|---|---|---|---|---|
+| `grok-imagine-video-1.5` | USD per second | — | — | — | $1.000 |
 
 _Full per-model breakdown (including non-canonical models): [`docs/prices.md`](docs/prices.md). Raw snapshots: [`data/snapshots/`](data/snapshots/). Machine-readable: [`data/prices.latest.json`](data/prices.latest.json)._
 
